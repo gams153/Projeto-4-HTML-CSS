@@ -1,0 +1,144 @@
+* { margin: 0; padding: 0; box-sizing: border-box; scroll-behavior: smooth; }
+
+body {
+  font-family: "Poppins", sans-serif;
+  color: #333;
+}
+
+header {
+  position: fixed;
+  width: 100%;
+  top: 0;
+  background: white;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  z-index: 1000;
+}
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 40px;
+}
+.logo {
+  color: #0b3d91;
+  font-size: 1.5em;
+  font-weight: bold;
+}
+.menu {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+.menu a {
+  text-decoration: none;
+  color: #333;
+  font-weight: 500;
+}
+.menu a:hover {
+  color: #0b3d91;
+}
+
+.hero {
+  background: url('https://images.unsplash.com/photo-1605902711622-cfb43c4437b5?auto=format&fit=crop&w=1400&q=80') center/cover no-repeat;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  color: white;
+}
+.overlay {
+  background: rgba(0,0,0,0.6);
+  padding: 50px;
+  border-radius: 10px;
+}
+.overlay h2 {
+  font-size: 2.5em;
+  margin-bottom: 10px;
+}
+.btn {
+  display: inline-block;
+  background: #f5c542;
+  color: #0b3d91;
+  padding: 10px 25px;
+  border-radius: 30px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.section {
+  padding: 80px 20px;
+  text-align: center;
+}
+.section.light {
+  background: #f9f9f9;
+}
+
+.cards {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 30px;
+  margin-top: 30px;
+}
+.card {
+  background: white;
+  width: 280px;
+  padding: 25px;
+  border-radius: 15px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.plans {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 25px;
+  margin-top: 40px;
+}
+.plan {
+  background: white;
+  width: 250px;
+  padding: 30px;
+  border-radius: 20px;
+  box-shadow: 0 5px 10px rgba(0,0,0,0.1);
+  text-align: center;
+}
+.plan.destaque {
+  background: #0b3d91;
+  color: white;
+  transform: scale(1.05);
+}
+.plan button {
+  background: #f5c542;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 25px;
+  cursor: pointer;
+  margin-top: 15px;
+  font-weight: bold;
+}
+
+footer {
+  background: #0b3d91;
+  color: white;
+  padding: 40px 20px;
+  text-align: center;
+}
+.socials a {
+  color: #f5c542;
+  text-decoration: none;
+  margin: 0 5px;
+}
+.copy {
+  margin-top: 15px;
+  font-size: 0.9em;
+  color: #ddd;
+}
+
+@media (max-width:768px) {
+  .menu { display: none; }
+  .hero h2 { font-size: 1.8em; }
+  .cards, .plans { flex-direction: column; align-items: center; }
+  .plan { width: 80%; }
+}
